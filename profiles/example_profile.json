@@ -1,0 +1,200 @@
+{
+  "format": "minikeyboardcfg/1",
+  "keys": [
+    {
+      "index": 0,
+      "control": "Key 1",
+      "action": {
+        "type": "Key",
+        "modifiers": 8,
+        "usage": 7
+      }
+    },
+    {
+      "index": 1,
+      "control": "Key 2",
+      "action": {
+        "type": "Media",
+        "usage": 551
+      }
+    },
+    {
+      "index": 2,
+      "control": "Key 3",
+      "action": {
+        "type": "System",
+        "code": 2
+      }
+    },
+    {
+      "index": 3,
+      "control": "Key 4",
+      "action": {
+        "type": "Key",
+        "modifiers": 0,
+        "usage": 80
+      }
+    },
+    {
+      "index": 4,
+      "control": "Key 5",
+      "action": {
+        "type": "Mouse",
+        "buttons": 4,
+        "wheel": 0
+      }
+    },
+    {
+      "index": 5,
+      "control": "Key 6",
+      "action": {
+        "type": "Key",
+        "modifiers": 0,
+        "usage": 79
+      }
+    },
+    {
+      "index": 16,
+      "control": "Knob 1 press",
+      "action": {
+        "type": "Media",
+        "usage": 205
+      }
+    },
+    {
+      "index": 17,
+      "control": "Knob 1 clockwise",
+      "action": {
+        "type": "Mouse",
+        "buttons": 0,
+        "wheel": 1
+      }
+    },
+    {
+      "index": 18,
+      "control": "Knob 1 counter-clockwise",
+      "action": {
+        "type": "Mouse",
+        "buttons": 0,
+        "wheel": -1
+      }
+    },
+    {
+      "index": 19,
+      "control": "Knob 2 press",
+      "action": {
+        "type": "Media",
+        "usage": 226
+      }
+    },
+    {
+      "index": 20,
+      "control": "Knob 2 clockwise",
+      "action": {
+        "type": "Media",
+        "usage": 233
+      }
+    },
+    {
+      "index": 21,
+      "control": "Knob 2 counter-clockwise",
+      "action": {
+        "type": "Media",
+        "usage": 234
+      }
+    }
+  ],
+  "lighting": {
+    "mode": 4,
+    "brightness": 4,
+    "speed": 2,
+    "direction": 0,
+    "monochrome": false,
+    "hue": 0,
+    "saturation": 255,
+    "value": 255
+  },
+  "key_colors": [
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255
+    ]
+  ],
+  "macros": [
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    },
+    {
+      "steps": []
+    }
+  ],
+  "website_url": ""
+}

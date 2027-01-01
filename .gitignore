@@ -1,0 +1,48 @@
+# --- Build output ---
+/target/
+*.rar
+*.zip
+*.pdb
+
+# --- Secrets / credentials (none in this project; guard against future mistakes) ---
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*
+secrets*
+
+# --- Personal photos (phone pictures carry GPS location in their metadata) ---
+PXL_*.jpg
+IMG_*.jpg
+# Originals of the README images; the repo uses metadata-free copies in docs/images/
+/Photo.jpg
+/Screenshot.png
+/MiniKeyboardCfg.jpeg
+
+# --- Working notes, debug and vendor-reference screenshots ---
+*.docx
+/2026-*.png
+/button_*.png
+/lighting-*.png
+/macro-*.png
+/Settings.png
+/blank_keyboard_layout.jpeg
+/example assigned_keyboard_layout.png
+# Duplicate of assets/MiniKeyboardCfg.ico
+/MiniKeyboardCfg.ico
+
+# --- User data written by the app next to the exe ---
+profiles/*
+!profiles/example_profile.json
+last_plan.txt
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store

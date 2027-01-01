@@ -1,0 +1,45 @@
+[package]
+name = "minikeyboardcfg"
+version = "0.1.0"
+edition = "2021"
+description = "Offline, user-space USB HID configurator for the 6D83:DCFA mini keypad (6 keys, 2 knobs)"
+license = "MIT"
+publish = false
+default-run = "MiniKeyboardCfg"
+
+[lib]
+name = "minikb"
+path = "src/lib.rs"
+
+# GUI: MiniKeyboardCfg.exe
+[[bin]]
+name = "MiniKeyboardCfg"
+path = "src/main.rs"
+
+# Console tool: mkcfg.exe (list / probe / dump / plan / apply)
+[[bin]]
+name = "mkcfg"
+path = "src/bin/mkcfg.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# Native GUI. No web, no WebView, no persistence/network features.
+eframe = { version = "0.38", default-features = false, features = ["default_fonts", "glow", "x11"] }
+
+# USB HID. On Windows use the pure-Rust native backend (talks to hid.dll directly).
+[target.'cfg(windows)'.dependencies]
+hidapi = { version = "2.6", default-features = false, features = ["windows-native"] }
+
+# Non-Windows (development / CI only): hidraw backend.
+[target.'cfg(not(windows))'.dependencies]
+hidapi = { version = "2.6", default-features = false, features = ["linux-static-hidraw"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+
+[build-dependencies]
+embed-resource = "3.0.12"

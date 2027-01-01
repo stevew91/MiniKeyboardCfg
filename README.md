@@ -134,3 +134,6 @@ cross-checked against the notes of [knurl](https://github.com/dozzenn/knurl) and
 [MacroPad](https://github.com/ysalitrynskyi/MacroPad). No code was copied from either project.
 
 Not affiliated with the keypad's manufacturer.
+
+## License
+MIT — see [LICENSE](LICENSE).
